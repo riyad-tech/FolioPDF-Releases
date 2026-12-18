@@ -6,12 +6,12 @@
 
 **A native, offline-first macOS PDF editor for Apple Silicon.**
 
-[![Latest Release](https://img.shields.io/github/v/release/riyad-tech/FolioPDF-Releases?label=Version&color=1F2937)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0)
-[![macOS](https://img.shields.io/badge/macOS-14.0%2B%20Apple%20Silicon-374151?logo=apple&logoColor=white)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0)
-[![DMG Size](https://img.shields.io/badge/DMG-7.8%20MB-4B5563)](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg)
+[![Latest Release](https://img.shields.io/github/v/release/riyad-tech/FolioPDF-Releases?label=Version&color=1F2937)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1)
+[![macOS](https://img.shields.io/badge/macOS-14.0%2B%20Apple%20Silicon-374151?logo=apple&logoColor=white)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1)
+[![DMG Size](https://img.shields.io/badge/DMG-7.9%20MB-4B5563)](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg)
 [![License](https://img.shields.io/badge/License-Proprietary-6B7280)](LICENSE)
 
-[**Download v1.0.0 (DMG)**](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg) · [**Website**](https://riyad-tech.github.io/FolioPDF-Releases/) · [**All Releases**](https://github.com/riyad-tech/FolioPDF-Releases/releases) · [**Installation**](INSTALLATION.md) · [**FAQ**](docs/FAQ.md)
+[**Download v1.0.1 (DMG)**](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg) · [**Website**](https://riyad-tech.github.io/FolioPDF-Releases/) · [**All Releases**](https://github.com/riyad-tech/FolioPDF-Releases/releases) · [**Installation**](INSTALLATION.md) · [**FAQ**](docs/FAQ.md)
 
 *100% local · Zero cloud · Zero telemetry · Developed by [Riyad Hasan](https://github.com/riyad-tech).*
 
@@ -25,13 +25,14 @@
 
 | Release | Build | Platform | File | Size | SHA-256 |
 |---|---:|---|---|---:|---|
-| **[v1.0.0](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0)** *(Latest)* | 100 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.0.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg) | 7.8 MB | `4101dd33f9c349ca208b926a8063d91899218c2c64db2a92aae52c6742e666f2` |
+| **[v1.0.1](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1)** *(Latest)* | 101 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.1.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg) | 7.9 MB | `ca06c039c69cecdd21e40e6805b0ef07ee62dd2c0c8365053edd6c401bbf9208` |
+| [v1.0.0](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0) | 100 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.0.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg) | 7.8 MB | `4101dd33f9c349ca208b926a8063d91899218c2c64db2a92aae52c6742e666f2` |
 | [v0.7.0](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v0.7.0) *(Archived MIT)* | 70 | macOS 14.0+ (`arm64`) | [`FolioPDF-v0.7.0-macos-arm64.zip`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v0.7.0/FolioPDF-v0.7.0-macos-arm64.zip) | 6.0 MB | `bc5b1b0cd870ba9bc07141945191f3e5cb5a3c56c67774572e7dbd60b1052116` |
 
-Checksums file: [`SHA256SUMS.txt`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/SHA256SUMS.txt)
+Checksums file: [`SHA256SUMS.txt`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/SHA256SUMS.txt) · Sparkle ZIP: [`FolioPDF-1.0.1-macos-arm64.zip`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1-macos-arm64.zip)
 
 ```bash
-shasum -a 256 FolioPDF-1.0.0.dmg
+shasum -a 256 FolioPDF-1.0.1.dmg
 ```
 
 > **Signing Notice:** FolioPDF `v1.0.0` is **ad-hoc signed** and is **not notarized by Apple**. macOS Gatekeeper may display a security warning on first launch. See [Installation Instructions](#installation) below.  
@@ -70,7 +71,7 @@ shasum -a 256 FolioPDF-1.0.0.dmg
 
 ## Installation
 
-1. Download **`FolioPDF-1.0.0.dmg`** from [Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0) and verify its SHA-256 checksum.
+1. Download **`FolioPDF-1.0.1.dmg`** from [Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1) and verify its SHA-256 checksum.
 2. Open the DMG and drag **`FolioPDF.app`** into **`/Applications`**.
 3. On first launch (because the build is ad-hoc signed and not notarized):
    - Right-click **`FolioPDF.app`** in `/Applications` → **Open**, then click **Open**; **or**

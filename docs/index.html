@@ -30,11 +30,11 @@
     <section class="hero">
       <div class="container">
         <img class="hero-icon" src="assets/logo.png" alt="FolioPDF App Icon" />
-        <div class="pill">v1.0.0 (Build 100) · macOS 14.0+ · Apple Silicon</div>
+        <div class="pill">v1.0.1 (Build 101) · macOS 14.0+ · Apple Silicon</div>
         <h1>A native PDF editor built for speed and privacy.</h1>
         <p class="lead">Read, edit text and images, annotate, run offline OCR, organize pages, sign, and encrypt PDFs — 100% locally on your Mac with zero cloud and zero telemetry.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg">Download for Apple Silicon (7.8 MB)</a>
+          <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg">Download for Apple Silicon (7.9 MB)</a>
           <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases">View on GitHub</a>
         </div>
         <div class="hero-meta">Requires macOS 14.0+ on Apple Silicon (M1 or later) · Ad-hoc signed, not notarized</div>
@@ -52,20 +52,21 @@
         </div>
         <div class="dl-card">
           <div>
-            <h3 style="margin:0 0 6px;font-size:20px;">FolioPDF v1.0.0 — Build 100</h3>
-            <p style="margin:0;color:var(--text-secondary);font-size:14px;">Native macOS Apple Silicon (<code>arm64</code>) · 7.8 MB DMG (8,214,208 bytes) · Released December 19, 2026</p>
+            <h3 style="margin:0 0 6px;font-size:20px;">FolioPDF v1.0.1 — Build 101</h3>
+            <p style="margin:0;color:var(--text-secondary);font-size:14px;">Native macOS Apple Silicon (<code>arm64</code>) · 7.9 MB DMG (8,254,276 bytes) · Released December 19, 2026</p>
             <div class="sha-box">
-              <code id="sha256">4101dd33f9c349ca208b926a8063d91899218c2c64db2a92aae52c6742e666f2</code>
+              <code id="sha256">ca06c039c69cecdd21e40e6805b0ef07ee62dd2c0c8365053edd6c401bbf9208</code>
               <button class="btn btn-secondary btn-sm" type="button" onclick="copySha(this)">Copy SHA-256</button>
             </div>
             <div class="notice">
-              <strong>Security notice:</strong> FolioPDF v1.0.0 is <strong>ad-hoc signed and not notarized by Apple</strong>. macOS Gatekeeper may display a security warning on first launch. Verify the SHA-256 checksum and follow the installation steps below.
+              <strong>Security notice:</strong> FolioPDF v1.0.1 is <strong>ad-hoc signed and not notarized by Apple</strong>. macOS Gatekeeper may display a security warning on first launch. Verify the SHA-256 checksum and follow the installation steps below.
             </div>
           </div>
           <div style="display:flex;flex-direction:column;gap:10px;">
-            <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg">Download FolioPDF-1.0.0.dmg</a>
-            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/SHA256SUMS.txt">Download SHA256SUMS.txt</a>
-            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0">Release Notes</a>
+            <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg">Download FolioPDF-1.0.1.dmg</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1-macos-arm64.zip">Download Sparkle ZIP (7.9 MB)</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/SHA256SUMS.txt">Download SHA256SUMS.txt</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1">Release Notes</a>
           </div>
         </div>
       </div>
@@ -161,7 +162,7 @@
         </div>
         <div class="card">
           <ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:12px;font-size:14.5px;color:var(--text-secondary);">
-            <li>Download <strong>FolioPDF-1.0.0.dmg</strong> and verify its SHA-256 checksum:<pre class="code">shasum -a 256 FolioPDF-1.0.0.dmg</pre></li>
+            <li>Download <strong>FolioPDF-1.0.1.dmg</strong> and verify its SHA-256 checksum:<pre class="code">shasum -a 256 FolioPDF-1.0.1.dmg</pre></li>
             <li>Double-click the DMG and drag <strong>FolioPDF.app</strong> into <strong>Applications</strong>.</li>
             <li>Because v1.0.0 is ad-hoc signed and not notarized, right-click <strong>FolioPDF.app</strong> in <code>/Applications</code> → <strong>Open</strong> (or open <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>), or run:<pre class="code">xattr -dr com.apple.quarantine /Applications/FolioPDF.app</pre></li>
             <li><em>(Optional)</em> Install Homebrew CLI tools for extra engines:<pre class="code">brew install qpdf tesseract tesseract-lang
@@ -182,7 +183,13 @@ brew install --cask libreoffice</pre></li>
             <thead><tr><th>Version</th><th>Date</th><th>License</th><th>Download</th></tr></thead>
             <tbody>
               <tr>
-                <td><strong>v1.0.0</strong> (Build 100) — Latest</td>
+                <td><strong>v1.0.1</strong> (Build 101) — Latest</td>
+                <td>2026-12-19</td>
+                <td>Proprietary</td>
+                <td><a href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg" style="text-decoration:underline;">FolioPDF-1.0.1.dmg</a> (7.9 MB)</td>
+              </tr>
+              <tr>
+                <td>v1.0.0 (Build 100)</td>
                 <td>2026-12-19</td>
                 <td>Proprietary</td>
                 <td><a href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg" style="text-decoration:underline;">FolioPDF-1.0.0.dmg</a> (7.8 MB)</td>

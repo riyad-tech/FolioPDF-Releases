@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>FolioPDF</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Sat, 19 Dec 2026 02:36:53 +0600</pubDate>
+            <link>https://github.com/riyad-tech/FolioPDF-Releases/releases</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/riyad-tech/FolioPDF-Releases/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1-macos-arm64.zip" length="8322371" type="application/octet-stream" sparkle:edSignature="uRvjANukhDgNX7ygfV6FT+q6I+4TNDU6NTpVmzWp9K22CKkex0FCUQ8LetFUkXAt7VRlnRO+/hNKXMhohsqvAQ=="/>
+        </item>
+    </channel>
+</rss>

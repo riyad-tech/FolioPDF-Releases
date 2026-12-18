@@ -4,6 +4,22 @@ All notable public releases of **FolioPDF** for macOS (Apple Silicon `arm64`).
 
 ---
 
+## [v1.0.1] — Build 101 (2026-12-19)
+
+Patch release fixing **Check for Updates** and activating the signed Sparkle 2 update feed.
+
+### Fixed & Improved
+- Published the EdDSA-signed Sparkle 2 `appcast.xml` feed (`https://riyad-tech.github.io/FolioPDF-Releases/appcast.xml`) and `FolioPDF-1.0.1-macos-arm64.zip` archive.
+- Added `GitHubReleaseChecker` querying the official public GitHub Releases API for reliable latest-version detection (semantic version comparison, ignores drafts/prereleases, never misreports offline/HTTP errors as up to date).
+- Upgraded **Settings → Updates** with explicit status states (`Checking...`, `You're using the latest version.`, `An update is available.`, `Unable to check for updates. Check your internet connection.`, `Update service unavailable.`, `Download failed.`), `Installed Version`, `Latest Available Version`, `Last Checked`, and **Download Release** link.
+
+### Downloads
+- `FolioPDF-1.0.1.dmg` (`7.9 MB`, `8,254,276` bytes) — SHA-256: `ca06c039c69cecdd21e40e6805b0ef07ee62dd2c0c8365053edd6c401bbf9208`
+- `FolioPDF-1.0.1-macos-arm64.zip` (`7.9 MB`, `8,322,371` bytes) — SHA-256: `3e079faddd3a180d55d4c0e7d230724bae9816fd36cb132239555afff8de78e4`
+- `SHA256SUMS.txt`
+
+---
+
 ## [v1.0.0] — Build 100 (2026-12-19)
 
 First stable public release of FolioPDF for macOS Apple Silicon (`arm64`), distributed as a proprietary binary (`Copyright © 2026 Riyad Hasan. All rights reserved.`).
