@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or new capability for FolioPDF.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow
+      description: What are you trying to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should FolioPDF handle it?
+    validations:
+      required: true

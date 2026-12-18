@@ -1,0 +1,9 @@
+title: "[Discussion]: "
+body:
+  - type: textarea
+    id: body
+    attributes:
+      label: Topic
+      description: Share feedback, questions, or workflow tips about FolioPDF.
+    validations:
+      required: true

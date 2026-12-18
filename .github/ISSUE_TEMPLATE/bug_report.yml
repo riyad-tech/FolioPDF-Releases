@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in FolioPDF.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Thank you for reporting an issue with FolioPDF.
+        **Please do not attach confidential or personal PDFs to public issues.**
+  - type: input
+    id: version
+    attributes:
+      label: FolioPDF Version & Build
+      description: Found in FolioPDF → About FolioPDF.
+      placeholder: "e.g. 1.0.0 (Build 100)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Hardware
+      placeholder: "e.g. macOS 15.2, Apple M2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open a PDF document
+        2. Switch to Edit mode
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: tools
+    attributes:
+      label: Optional Homebrew Engines Installed
+      options:
+        - label: qpdf
+        - label: Tesseract OCR
+        - label: LibreOffice

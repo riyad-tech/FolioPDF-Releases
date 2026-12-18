@@ -5,7 +5,7 @@
 - **Apple Silicon (`arm64`)** — M1, M2, M3, M4 or later
 
 ## Install from DMG
-1. Download **`FolioPDF-1.0.0.dmg`** from [GitHub Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases) (once published).
+1. Download **`FolioPDF-1.0.0.dmg`** from [GitHub Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0).
 2. *(Recommended)* Verify its checksum against `SHA256SUMS.txt`:
    ```bash
    shasum -a 256 -c SHA256SUMS.txt

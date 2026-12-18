@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FolioPDF — Native Offline PDF Editor for macOS</title>
+  <meta name="description" content="FolioPDF is a native, offline-first PDF editor for macOS Apple Silicon. Edit text and images, annotate, run local OCR, organize pages, sign, and encrypt — zero cloud, zero telemetry." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="assets/logo.png" alt="FolioPDF icon" />
+        <span>FolioPDF</span>
+      </a>
+      <nav class="nav-links">
+        <a class="hide-sm" href="#features">Features</a>
+        <a class="hide-sm" href="#screenshots">Screenshots</a>
+        <a class="hide-sm" href="#install">Install</a>
+        <a class="hide-sm" href="#releases">Releases</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="hero-icon" src="assets/logo.png" alt="FolioPDF App Icon" />
+        <div class="pill">v1.0.0 (Build 100) · macOS 14.0+ · Apple Silicon</div>
+        <h1>A native PDF editor built for speed and privacy.</h1>
+        <p class="lead">Read, edit text and images, annotate, run offline OCR, organize pages, sign, and encrypt PDFs — 100% locally on your Mac with zero cloud and zero telemetry.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg">Download for Apple Silicon (7.8 MB)</a>
+          <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases">View on GitHub</a>
+        </div>
+        <div class="hero-meta">Requires macOS 14.0+ on Apple Silicon (M1 or later) · Ad-hoc signed, not notarized</div>
+        <div class="hero-shot">
+          <img src="screenshots/home.png" alt="FolioPDF Home Screen on macOS" />
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>Download FolioPDF</h2>
+          <p>Official releases are distributed directly via GitHub Releases with verified SHA-256 checksums.</p>
+        </div>
+        <div class="dl-card">
+          <div>
+            <h3 style="margin:0 0 6px;font-size:20px;">FolioPDF v1.0.0 — Build 100</h3>
+            <p style="margin:0;color:var(--text-secondary);font-size:14px;">Native macOS Apple Silicon (<code>arm64</code>) · 7.8 MB DMG (8,214,208 bytes) · Released December 19, 2026</p>
+            <div class="sha-box">
+              <code id="sha256">4101dd33f9c349ca208b926a8063d91899218c2c64db2a92aae52c6742e666f2</code>
+              <button class="btn btn-secondary btn-sm" type="button" onclick="copySha(this)">Copy SHA-256</button>
+            </div>
+            <div class="notice">
+              <strong>Security notice:</strong> FolioPDF v1.0.0 is <strong>ad-hoc signed and not notarized by Apple</strong>. macOS Gatekeeper may display a security warning on first launch. Verify the SHA-256 checksum and follow the installation steps below.
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg">Download FolioPDF-1.0.0.dmg</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/SHA256SUMS.txt">Download SHA256SUMS.txt</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0">Release Notes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for real PDF workflows</h2>
+          <p>Engineered natively with Swift 6, SwiftUI + AppKit, PDFKit, PDFium, Apple Vision, and Security.framework.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Genuine Text &amp; Image Editing</h3>
+            <p>Inline multiline text editing with a visible caret, smooth drag-to-move, 8-handle resize, live color/font/style inspector, and in-memory PDFium processing.</p>
+          </div>
+          <div class="card">
+            <h3>Annotations &amp; Eraser</h3>
+            <p>14+ annotation tools with smooth freehand ink, directional arrows, a geometry-aware Eraser with hover highlight, and custom tool-specific cursors.</p>
+          </div>
+          <div class="card">
+            <h3>Offline OCR &amp; Export</h3>
+            <p>Local Apple Vision OCR, searchable PDFs, OCR Area, Enhance Scan, and native offline export to DOCX, XLSX, PNG, JPEG, TIFF, TXT, HTML, and RTF.</p>
+          </div>
+          <div class="card">
+            <h3>Organize &amp; Optimize</h3>
+            <p>Thumbnail grid reordering, Crop, Merge, Cross-Merge, Split, Compress PDF, Watermarks, Headers &amp; Footers, Bates Numbering, and Batch Rename.</p>
+          </div>
+          <div class="card">
+            <h3>Forms, Signatures &amp; Security</h3>
+            <p>AcroForm creation and filling, embedded attachments, handwritten &amp; PKCS#7/CMS digital signatures, permanent redaction, and optional AES-256 R6 encryption.</p>
+          </div>
+          <div class="card">
+            <h3>100% Private by Design</h3>
+            <p>Every file stays on your Mac. Passwords are never logged or stored in SQLite, and optional Sparkle 2 updates are strictly opt-in with EdDSA verification.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <h2>Workspace preview</h2>
+          <p>Clean, multi-region macOS interface with Light and Dark modes, multi-document tabs, and 7 collapsible drawers.</p>
+        </div>
+        <div class="grid-2">
+          <figure class="shot-card" style="margin:0;">
+            <img src="screenshots/edit.png" alt="Edit Mode" loading="lazy" />
+            <figcaption>Edit Mode — genuine PDFium text &amp; image editing</figcaption>
+          </figure>
+          <figure class="shot-card" style="margin:0;">
+            <img src="screenshots/comment.png" alt="Comment Mode" loading="lazy" />
+            <figcaption>Comment Mode — annotations, eraser &amp; Comments drawer</figcaption>
+          </figure>
+          <figure class="shot-card" style="margin:0;">
+            <img src="screenshots/ocr.png" alt="Offline OCR" loading="lazy" />
+            <figcaption>Offline OCR — Apple Vision text recognition</figcaption>
+          </figure>
+          <figure class="shot-card" style="margin:0;">
+            <img src="screenshots/organize.png" alt="Organize Mode" loading="lazy" />
+            <figcaption>Organize Mode — reorder, rotate, crop &amp; split pages</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="requirements">
+      <div class="container">
+        <div class="section-head">
+          <h2>System requirements</h2>
+          <p>Lightweight native bundle with optional external Homebrew engines.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Component</th><th>Requirement</th></tr></thead>
+            <tbody>
+              <tr><td>Operating System</td><td>macOS 14.0 (Sonoma) or later</td></tr>
+              <tr><td>Processor</td><td>Apple Silicon (<code>arm64</code> — M1, M2, M3, M4 or later)</td></tr>
+              <tr><td>Storage</td><td>~30 MB installed (7.8 MB DMG download)</td></tr>
+              <tr><td>Optional Tools</td><td><code>qpdf</code> (AES-256 R6 / repair), <code>tesseract</code> (Bengali OCR), <code>libreoffice</code> (Office export)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="container">
+        <div class="section-head">
+          <h2>Installation guide</h2>
+          <p>Verify the checksum and install safely in under a minute.</p>
+        </div>
+        <div class="card">
+          <ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:12px;font-size:14.5px;color:var(--text-secondary);">
+            <li>Download <strong>FolioPDF-1.0.0.dmg</strong> and verify its SHA-256 checksum:<pre class="code">shasum -a 256 FolioPDF-1.0.0.dmg</pre></li>
+            <li>Double-click the DMG and drag <strong>FolioPDF.app</strong> into <strong>Applications</strong>.</li>
+            <li>Because v1.0.0 is ad-hoc signed and not notarized, right-click <strong>FolioPDF.app</strong> in <code>/Applications</code> → <strong>Open</strong> (or open <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>), or run:<pre class="code">xattr -dr com.apple.quarantine /Applications/FolioPDF.app</pre></li>
+            <li><em>(Optional)</em> Install Homebrew CLI tools for extra engines:<pre class="code">brew install qpdf tesseract tesseract-lang
+brew install --cask libreoffice</pre></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="releases">
+      <div class="container">
+        <div class="section-head">
+          <h2>Release history</h2>
+          <p>Current stable release and archived historical version.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Version</th><th>Date</th><th>License</th><th>Download</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>v1.0.0</strong> (Build 100) — Latest</td>
+                <td>2026-12-19</td>
+                <td>Proprietary</td>
+                <td><a href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg" style="text-decoration:underline;">FolioPDF-1.0.0.dmg</a> (7.8 MB)</td>
+              </tr>
+              <tr>
+                <td>v0.7.0 (Build 70) — Archived</td>
+                <td>2026-12-18</td>
+                <td>MIT (Historical)</td>
+                <td><a href="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v0.7.0/FolioPDF-v0.7.0-macos-arm64.zip" style="text-decoration:underline;">FolioPDF-v0.7.0-macos-arm64.zip</a> (6.0 MB)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <details>
+          <summary>Why does macOS show a Gatekeeper warning?</summary>
+          <p>FolioPDF v1.0.0 is ad-hoc signed and not notarized with a paid Apple Developer ID certificate. Always verify the SHA-256 checksum before opening, then use right-click → Open or the quarantine command above.</p>
+        </details>
+        <details>
+          <summary>Are my PDF documents uploaded anywhere?</summary>
+          <p>No. FolioPDF operates 100% locally on your Mac with zero cloud dependency, no accounts, and no telemetry.</p>
+        </details>
+        <details>
+          <summary>Is FolioPDF distributed through GitHub Packages?</summary>
+          <p>No. GitHub Packages does not offer a native macOS DMG or generic binary registry, and we do not wrap macOS apps inside fake Docker containers. GitHub Releases is our official binary distribution channel.</p>
+        </details>
+        <details>
+          <summary>How do I set FolioPDF as my default PDF viewer?</summary>
+          <p>FolioPDF prompts once on first launch (after the Welcome screen) using macOS's native consent API. You can also change it anytime in <strong>Settings → General → Default PDF Application</strong> or Finder's <strong>Get Info (⌘I)</strong>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="container">
+        <div class="card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+          <div>
+            <h3 style="margin:0 0 6px;font-size:18px;">Need help or found a bug?</h3>
+            <p style="margin:0;color:var(--text-secondary);font-size:14px;">Open an issue on GitHub using our bug report or feature request templates. Please do not attach personal PDFs.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://github.com/riyad-tech/FolioPDF-Releases/issues">Report an Issue</a>
+            <a class="btn btn-secondary" href="https://github.com/riyad-tech/FolioPDF-Releases/blob/main/SECURITY.md">Security Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Copyright © 2026 Riyad Hasan. All rights reserved. Independent project; not affiliated with Wondershare.</div>
+      <div class="footer-links">
+        <a href="https://github.com/riyad-tech/FolioPDF-Releases">GitHub</a>
+        <a href="https://github.com/riyad-tech/FolioPDF-Releases/blob/main/LICENSE">License</a>
+        <a href="https://github.com/riyad-tech/FolioPDF-Releases/blob/main/THIRD_PARTY_NOTICES.md">Third-Party Notices</a>
+        <a href="https://github.com/riyad-tech/FolioPDF-Releases/blob/main/CHANGELOG.md">Changelog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copySha(btn) {
+      const txt = document.getElementById('sha256').textContent;
+      navigator.clipboard.writeText(txt).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => btn.textContent = orig, 1500);
+      });
+    }
+  </script>
+</body>
+</html>

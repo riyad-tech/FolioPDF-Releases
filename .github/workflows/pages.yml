@@ -1,12 +1,14 @@
-name: Deploy Sparkle Appcast to GitHub Pages
+name: Deploy FolioPDF Website & Appcast to GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
+      - "docs/**"
+      - "screenshots/**"
       - "appcast.xml"
-      - "index.html"
       - ".nojekyll"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -28,17 +30,19 @@ jobs:
       - name: Checkout public distribution repository
         uses: actions/checkout@v4
 
-      - name: Stage only public-safe static files
+      - name: Stage only public-safe static site files
         run: |
-          mkdir -p _site
+          rm -rf _site
+          mkdir -p _site/assets _site/screenshots
           touch _site/.nojekyll
+          cp docs/index.html _site/index.html
+          cp docs/styles.css _site/styles.css
+          cp -R docs/assets/* _site/assets/
+          cp screenshots/*.png _site/screenshots/
+          cp THIRD_PARTY_NOTICES.md _site/THIRD_PARTY_NOTICES.md
           if [[ -f appcast.xml ]]; then
             cp appcast.xml _site/appcast.xml
           fi
-          if [[ -f index.html ]]; then
-            cp index.html _site/index.html
-          fi
-          cp THIRD_PARTY_NOTICES.md _site/THIRD_PARTY_NOTICES.md
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
