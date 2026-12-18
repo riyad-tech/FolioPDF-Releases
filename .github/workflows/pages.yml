@@ -1,0 +1,53 @@
+name: Deploy Sparkle Appcast to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "appcast.xml"
+      - "index.html"
+      - ".nojekyll"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-foliopdf-releases
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout public distribution repository
+        uses: actions/checkout@v4
+
+      - name: Stage only public-safe static files
+        run: |
+          mkdir -p _site
+          touch _site/.nojekyll
+          if [[ -f appcast.xml ]]; then
+            cp appcast.xml _site/appcast.xml
+          fi
+          if [[ -f index.html ]]; then
+            cp index.html _site/index.html
+          fi
+          cp THIRD_PARTY_NOTICES.md _site/THIRD_PARTY_NOTICES.md
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
