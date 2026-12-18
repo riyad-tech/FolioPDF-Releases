@@ -1,0 +1,50 @@
+FolioPDF Proprietary Software License
+
+Copyright © 2026 Riyad Hasan. All rights reserved.
+
+1. Ownership
+This repository, including all original FolioPDF source code, documentation,
+UI designs, graphics, icons, scripts, and build assets (collectively, the
+"Software"), is the exclusive intellectual property of Riyad Hasan.
+
+2. Restrictions
+Except as expressly authorized in writing by Riyad Hasan, no person or entity
+may:
+  (a) copy, reproduce, or mirror the Software;
+  (b) modify, adapt, translate, or create derivative works based on the
+      Software;
+  (c) distribute, publish, sell, rent, lease, sublicense, or otherwise make
+      the Software available to any third party; or
+  (d) commercially exploit the Software in whole or in part.
+
+3. Binary Distribution
+Official compiled binaries distributed by Riyad Hasan through
+https://github.com/riyad-tech/FolioPDF-Releases are licensed solely for
+personal, non-redistributable installation and use on macOS, unless a separate
+written agreement states otherwise. Reverse engineering, decompilation, or
+disassembly of the original Software is prohibited except to the extent
+expressly permitted by applicable law.
+
+4. Third-Party Components
+The Software incorporates or optionally interacts with third-party open-source
+and system components (including PDFium, Sparkle 2, and optional external tools
+such as qpdf, Tesseract OCR, and LibreOffice). Those components are NOT covered
+by this proprietary license; each remains governed strictly by its own
+respective license and copyright notices. See THIRD_PARTY_NOTICES.md and
+THIRD_PARTY_LICENSES.md for complete notices and terms.
+
+5. Historical MIT-Licensed Release (v0.7.0)
+Prior to this license change, FolioPDF v0.7.0 (commit 2f3bdc3 and the
+corresponding binary archive FolioPDF-v0.7.0-macos-arm64.zip) was publicly
+distributed under the MIT License. This proprietary license applies
+prospectively to all subsequent versions and changes; it does not revoke or
+alter permissions already granted under the MIT License for copies of v0.7.0
+previously obtained under that license.
+
+6. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
