@@ -4,6 +4,22 @@ All notable public releases of **FolioPDF** for macOS (Apple Silicon `arm64`).
 
 ---
 
+## [v1.0.2] — Build 102 (2026-12-19)
+
+Fixes duplicate application windows and duplicate document tabs when opening PDFs from Finder, Dock drag-and-drop, or "Open With".
+
+### Fixed
+- Switched primary workspace scene from `WindowGroup` to single-instance `Window("FolioPDF", id: "main-workspace")` with `.handlesExternalEvents(matching: ["*"])` and primary window activation.
+- Added centralized `DocumentOpenCoordinator` with symlink/Unicode/case URL canonicalization, batch deduplication, in-flight duplicate rejection, and dual-delivery burst coalescing.
+- Added `applicationShouldHandleReopen(_:hasVisibleWindows:)` and preserved multi-tab workspace, unsaved-document safety, security-scoped resource lifecycle, and recent documents.
+
+### Downloads
+- `FolioPDF-1.0.2.dmg` (`7.9 MB`, `8,261,511` bytes) — SHA-256: `c464c48c3c78de1939dce21b2b07430e2c970be44a58c392d39a8c22572b2f52`
+- `FolioPDF-1.0.2-macos-arm64.zip` (`7.9 MB`, `8,335,803` bytes) — SHA-256: `8d4bfc56f75ca242388e5d40cff336bdc65be11f08cfde37ceeee9686935e10d`
+- `SHA256SUMS.txt`
+
+---
+
 ## [v1.0.1] — Build 101 (2026-12-19)
 
 Patch release fixing **Check for Updates** and activating the signed Sparkle 2 update feed.

@@ -1,16 +1,16 @@
-# Installing FolioPDF (`v1.0.1`)
+# Installing FolioPDF (`v1.0.2`)
 
 ## System Requirements
 - **macOS 14.0 (Sonoma)** or later
 - **Apple Silicon (`arm64`)** — M1, M2, M3, M4 or later
 
 ## Install from DMG
-1. Download **`FolioPDF-1.0.1.dmg`** from [GitHub Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1).
+1. Download **`FolioPDF-1.0.2.dmg`** from [GitHub Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.2).
 2. *(Recommended)* Verify its checksum against `SHA256SUMS.txt`:
    ```bash
    shasum -a 256 -c SHA256SUMS.txt
    ```
-3. Double-click `FolioPDF-1.0.1.dmg` and drag **`FolioPDF.app`** into the **Applications** shortcut.
+3. Double-click `FolioPDF-1.0.2.dmg` and drag **`FolioPDF.app`** into the **Applications** shortcut.
 4. Eject the disk image.
 
 ## Signing & First Launch (Gatekeeper)
