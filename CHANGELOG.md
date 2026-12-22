@@ -2,6 +2,17 @@
 
 All notable public releases of **FolioPDF** are documented here.
 
+## [2.0.1] — 2026-12-22
+
+Cross-platform Folio AI UI integration and Sparkle update release for **macOS (ARM64)** and **Windows (x64)**.
+
+### Added & Fixed
+- **macOS Folio AI UI:** Dedicated Folio AI entry in the Home sidebar, far-left document mode rail, top bar, and **Tool → Folio AI… (`⌘⇧I`)** menu, with 6-tab local Ollama workspace, open-PDF indexing, clickable page citations, guided setup, and explicit download confirmation.
+- **Windows Folio AI UI:** Dedicated Folio AI entry in the WinUI 3 top bar, Home sidebar, and document mode rail wired to the native M6 `FolioAiViewModel` and `folio_ffi.dll`.
+- **Sparkle Auto-Update (`Build 201`):** Published EdDSA-signed `FolioPDF-v2.0.1-macos-arm64.zip` and updated `appcast.xml` so existing `v1.0.2` and `v2.0.0` installations upgrade cleanly.
+
+---
+
 ## [2.0.0] — 2026-12-22
 
 Major cross-platform release bringing **FolioPDF** to both **macOS (Apple Silicon ARM64)** and **Windows (x64)** on a unified, offline-first native engine.
