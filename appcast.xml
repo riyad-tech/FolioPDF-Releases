@@ -3,6 +3,17 @@
     <channel>
         <title>FolioPDF</title>
         <item>
+            <title>2.0.2</title>
+            <pubDate>Tue, 22 Dec 2026 16:22:00 +0600</pubDate>
+            <link>https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v2.0.2</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v2.0.2</sparkle:fullReleaseNotesLink>
+            <sparkle:version>202</sparkle:version>
+            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.2/FolioPDF-v2.0.2-macos-arm64.zip" length="8696362" type="application/octet-stream" sparkle:edSignature="W6uP7rVt/S9d//mW6jVSd4+XGZ82crGuLuEhtiRfyPdKbXmIM/m91c37OGh4u/I9NLGc72E5hKYYg9u0NVbYBw=="/>
+        </item>
+        <item>
             <title>2.0.1</title>
             <pubDate>Tue, 22 Dec 2026 14:25:00 +0600</pubDate>
             <link>https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v2.0.1</link>

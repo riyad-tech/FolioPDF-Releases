@@ -2,6 +2,16 @@
 
 All notable public releases of **FolioPDF** are documented here.
 
+## [2.0.2] — 2026-12-22
+
+One-click automatic local AI runtime installation and streaming model download release for **macOS (ARM64)** and **Windows (x64)**.
+
+### Added & Fixed
+- **One-Click AI Model Download & Automatic Runtime Setup:** Clicking **Download** on any model now runs a real 12-state automatic workflow (`CheckingRuntime` → `RuntimeInstalling` → `RuntimeStarting` → `Connecting` → `ModelDownloading` → `ModelVerifying` → `ModelInstalled`), downloading official SHA-256-verified Ollama (`Ollama.dmg` / `OllamaSetup.exe`), launching the native OS installer, starting Ollama locally on `127.0.0.1:11434`, and automatically continuing the model download with live MB / % / speed progress, Cancel, and Retry.
+- **Sparkle Auto-Update (`Build 202`):** Published EdDSA-signed `FolioPDF-v2.0.2-macos-arm64.zip` and updated `appcast.xml`.
+
+---
+
 ## [2.0.1] — 2026-12-22
 
 Cross-platform Folio AI UI integration and Sparkle update release for **macOS (ARM64)** and **Windows (x64)**.
