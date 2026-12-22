@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Support & FAQ
-    url: https://github.com/riyad-tech/FolioPDF-Releases/blob/main/SUPPORT.md
-    about: Check installation help and common troubleshooting steps first.
-  - name: Security Policy
-    url: https://github.com/riyad-tech/FolioPDF-Releases/blob/main/SECURITY.md
-    about: Report security vulnerabilities responsibly rather than in public issues.
+  - name: Security Vulnerability Report (Private)
+    url: https://github.com/riyad-tech/FolioPDF-Releases/security/advisories/new
+    about: Please report security issues privately instead of opening a public issue.

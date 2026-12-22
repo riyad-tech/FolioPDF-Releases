@@ -1,19 +1,22 @@
 name: Feature Request
-description: Suggest an improvement or new capability for FolioPDF.
+description: Suggest a new feature or improvement for FolioPDF
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
-  - type: textarea
-    id: problem
+  - type: dropdown
+    id: platform
     attributes:
-      label: Problem or Workflow
-      description: What are you trying to accomplish?
+      label: Platform
+      options:
+        - Both macOS and Windows
+        - macOS (Apple Silicon ARM64)
+        - Windows (x64)
     validations:
       required: true
   - type: textarea
-    id: proposal
+    id: details
     attributes:
-      label: Proposed Solution
-      description: How should FolioPDF handle it?
+      label: Feature description
+      description: Describe the workflow or capability you would like to see in FolioPDF.
     validations:
       required: true

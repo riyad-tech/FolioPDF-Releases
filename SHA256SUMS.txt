@@ -1,0 +1,2 @@
+2be43e71d13c5f8f2c6ee6bc8929c52eb84dd0582990f92366b75326436c99a3  FolioPDF-v2.0.0-macos-arm64.tar.gz
+c5a53bed8aa47e2ade67839253ceab3570a7385f19d8ca273d051e75228169e7  FolioPDF-v2.0.0-windows-x64.zip

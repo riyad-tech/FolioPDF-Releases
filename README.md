@@ -1,124 +1,147 @@
 <div align="center">
 
-<img src="screenshots/logo.png" alt="FolioPDF App Icon" width="96" height="96" />
+<img src="assets/screenshots/logo.png" alt="FolioPDF Logo" width="88" />
 
 # FolioPDF
 
-**A native, offline-first macOS PDF editor for Apple Silicon.**
+**A native, offline-first cross-platform PDF editor, converter, and local AI document workspace for macOS and Windows**
 
-[![Latest Release](https://img.shields.io/github/v/release/riyad-tech/FolioPDF-Releases?label=Version&color=1F2937)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.2)
-[![macOS](https://img.shields.io/badge/macOS-14.0%2B%20Apple%20Silicon-374151?logo=apple&logoColor=white)](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.2)
-[![DMG Size](https://img.shields.io/badge/DMG-7.9%20MB-4B5563)](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.2/FolioPDF-1.0.2.dmg)
-[![License](https://img.shields.io/badge/License-Proprietary-6B7280)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/riyad-tech/FolioPDF-Releases?color=2563EB&label=Version)](https://github.com/riyad-tech/FolioPDF-Releases/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-14.0%2B%20Apple%20Silicon%20(ARM64)-000000?logo=apple&logoColor=white)](docs/installation/macos.md)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11%20(x64)-0078D6?logo=windows&logoColor=white)](docs/installation/windows.md)
+[![Offline First](https://img.shields.io/badge/Privacy-100%25%20Local%20%C2%B7%20Zero%20Cloud-16A34A)](docs/privacy.md)
+[![License](https://img.shields.io/badge/License-Proprietary%20Binary%20Distribution-374151)](LICENSE)
 
-[**Download v1.0.2 (DMG)**](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.2/FolioPDF-1.0.2.dmg) · [**Website**](https://riyad-tech.github.io/FolioPDF-Releases/) · [**All Releases**](https://github.com/riyad-tech/FolioPDF-Releases/releases) · [**Installation**](INSTALLATION.md) · [**FAQ**](docs/FAQ.md)
-
-*100% local · Zero cloud · Zero telemetry · Developed by [Riyad Hasan](https://github.com/riyad-tech).*
+**Official Public Distribution Repository · Version 2.0 (`v2.0.0`)**  
+*Developed by [Riyad Hasan](https://github.com/riyad-tech).*
 
 </div>
 
 ---
 
-> **Official Distribution Repository:** This repository hosts public macOS binary releases, checksums, documentation, and third-party license notices for FolioPDF. The source repository is private. FolioPDF is independently developed and is not affiliated with Wondershare.
+## Download FolioPDF (Version 2.0)
 
-## Download
+> **Integrity Verification:** Always verify your downloaded package against `SHA256SUMS.txt` before extracting or running.
 
-| Release | Build | Platform | File | Size | SHA-256 |
-|---|---:|---|---|---:|---|
-| **[v1.0.2](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.2)** *(Latest)* | 102 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.2.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.2/FolioPDF-1.0.2.dmg) | 7.9 MB | `c464c48c3c78de1939dce21b2b07430e2c970be44a58c392d39a8c22572b2f52` |
-| [v1.0.1](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.1) | 101 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.1.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.1/FolioPDF-1.0.1.dmg) | 7.9 MB | `ca06c039c69cecdd21e40e6805b0ef07ee62dd2c0c8365053edd6c401bbf9208` |
-| [v1.0.0](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.0) | 100 | macOS 14.0+ (`arm64`) | [`FolioPDF-1.0.0.dmg`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.0/FolioPDF-1.0.0.dmg) | 7.8 MB | `4101dd33f9c349ca208b926a8063d91899218c2c64db2a92aae52c6742e666f2` |
-| [v0.7.0](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v0.7.0) *(Archived MIT)* | 70 | macOS 14.0+ (`arm64`) | [`FolioPDF-v0.7.0-macos-arm64.zip`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v0.7.0/FolioPDF-v0.7.0-macos-arm64.zip) | 6.0 MB | `bc5b1b0cd870ba9bc07141945191f3e5cb5a3c56c67774572e7dbd60b1052116` |
+| Platform | Architecture | Package | Download |
+|---|---|---|---|
+| **macOS** | Apple Silicon (`ARM64`) | Standalone `.tar.gz` (`13.64 MB`) | [FolioPDF-v2.0.0-macos-arm64.tar.gz](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/FolioPDF-v2.0.0-macos-arm64.tar.gz) |
+| **Windows** | 64-bit (`x64`) | Standalone `.zip` (`39.43 MB`) | [FolioPDF-v2.0.0-windows-x64.zip](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/FolioPDF-v2.0.0-windows-x64.zip) |
+| **Checksums** | All Platforms | `SHA-256` Manifest | [SHA256SUMS.txt](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/SHA256SUMS.txt) |
 
-Checksums file: [`SHA256SUMS.txt`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.2/SHA256SUMS.txt) · Sparkle ZIP: [`FolioPDF-1.0.2-macos-arm64.zip`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v1.0.2/FolioPDF-1.0.2-macos-arm64.zip)
-
-```bash
-shasum -a 256 FolioPDF-1.0.2.dmg
-```
-
-> **Signing Notice:** FolioPDF `v1.0.0` is **ad-hoc signed** and is **not notarized by Apple**. macOS Gatekeeper may display a security warning on first launch. See [Installation Instructions](#installation) below.  
-> **GitHub Packages:** GitHub Packages does not provide a native macOS `.dmg` or generic binary registry. See [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for the full evaluation.
+- Browse all releases: [GitHub Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases)
+- Quick download & checksum guide: [downloads/README.md](downloads/README.md)
 
 ---
 
-## Main Features
+## Product Overview
 
-- **Native macOS Workspace:** Five-region SwiftUI + AppKit interface with multi-document tabs, 5 reading themes, Light & Dark modes, and 7 collapsible drawers (`Thumbnails`, `Comments`, `Bookmarks`, `Fields`, `Attachments`, `Search`, `Layers`).
-- **Genuine PDF Editing:** Powered by pinned `arm64` PDFium (`chromium/8206`) with in-memory loading/saving. Inline multiline text insertion and editing, overlay-only drag-to-move and 8-handle resize, live color/font/style inspector, image insert/resize/replace/delete, and permanent top-level redaction.
-- **Annotations & Tool Cursors:** 14+ annotation types (highlight, underline, strikethrough, squiggly, sticky notes, typewriter, text box, smooth freehand ink, shapes, directional arrows, stamps), geometry-aware **Annotation Eraser** with hover highlight, custom haloed AppKit cursors, and full undo/redo.
-- **Offline OCR & Conversion:** Local Apple Vision OCR, searchable PDF generation, marquee OCR Area, Core Image Enhance Scan (before/after preview), native offline DOCX/XLSX export, PNG/JPEG/TIFF/TXT/HTML/RTF export, and Batch Convert.
-- **Organize, Optimize & Compare:** Full-canvas thumbnail grid, Crop, Merge, Cross-Merge, Split, Compress PDF (lossless & lossy with no-bloat guard), Watermarks, Headers & Footers, Bates Numbering, Batch Rename, and side-by-side Document Comparison.
-- **Security, Forms & Signatures:** AcroForm authoring/filling, embedded attachments, handwritten & PKCS#7/CMS digital signatures, interactive OCG layers, and optional `qpdf` AES-256 R6 encryption and repair.
-- **macOS Integration:** Native Default PDF Application setup, Finder/Dock file opening, and Sparkle 2 opt-in update framework.
+**FolioPDF** is a fast, native desktop PDF application built for **both macOS (Apple Silicon ARM64) and Windows (x64)**. Every document operation — reading, editing, annotations, forms, multilingual OCR, document import/export, batch conversion, compression, repair, permanent redaction, AES-256 encryption, PKCS#7 signature verification, workspace search, and optional local Folio AI — executes **locally on your computer** with zero cloud uploads and zero telemetry.
+
+---
+
+## Key Features (Version 2.0)
+
+- **Professional PDF Editing & Page Organization:** Edit text and replace images in the PDF content stream, manage Unicode/Bengali UTF-16BE bookmarks and page labels, and reorder, replace, extract, split, merge, or crop pages.
+- **Annotation, Review & Forms:** Rich annotation tools with XFDF import/export, AcroForm authoring/filling, and PDF JavaScript security inspection & sanitization.
+- **Offline Multilingual OCR & Searchable PDF:** Embedded Tesseract 5 OCR generating invisible searchable PDF text layers, including a dedicated Bengali (`ben`) adaptive OCR quality pipeline alongside English (`eng`), Arabic (`ara`), and Hindi (`hin`).
+- **Import, Export & Batch Conversion:** Export PDFs to PNG, JPEG, TIFF, and TXT; natively import DOCX, XLSX, PNG, JPEG, multipage TIFF, and TXT to PDF (plus optional local LibreOffice PPTX conversion); convert batches with memory-aware scheduling, pause/resume/cancel, crash recovery, and JSON/CSV reports.
+- **Advanced Professional PDF Tools:** Deep PDF Inspector, Optimization Analyzer, 6-Profile Compression (with signed-PDF protection), Safe Non-Overwriting Repair, Two-Step Cleanup Preview + Apply, 8 Workflow Presets, and 10 Review Stamps.
+- **Productivity Workspace:** Local Document Library (favorites, pins, collections, tags, relink), Tabbed Session & Crash Recovery, offline Cross-Document Search, Preferences & Shortcut Conflict Detection, Unified Task Center, and page-linked notes.
+- **Folio AI (Optional, Strictly Local):** Loopback-only (`http://127.0.0.1:11434`) Ollama integration for local Q&A with citations, hierarchical summarization, study assistant, structured JSON extraction, and AI security scanning.
+
+Full feature breakdown: [docs/features.md](docs/features.md)
 
 ---
 
 ## Screenshots
 
+Genuine macOS captures of FolioPDF:
+
 <p align="center">
-  <img src="screenshots/home.png" alt="FolioPDF Home Screen" width="49%" />
-  <img src="screenshots/edit.png" alt="FolioPDF Edit Mode" width="49%" />
+  <img src="assets/screenshots/home.png" alt="FolioPDF Home" width="49%" />
+  <img src="assets/screenshots/edit.png" alt="FolioPDF Edit Mode" width="49%" />
 </p>
 <p align="center">
-  <img src="screenshots/comment.png" alt="FolioPDF Comment & Annotation Mode" width="49%" />
-  <img src="screenshots/ocr.png" alt="FolioPDF Offline OCR Dialog" width="49%" />
+  <img src="assets/screenshots/comment.png" alt="FolioPDF Annotations" width="49%" />
+  <img src="assets/screenshots/ocr.png" alt="FolioPDF Offline OCR" width="49%" />
 </p>
 <p align="center">
-  <img src="screenshots/organize.png" alt="FolioPDF Organize Mode" width="49%" />
-  <img src="screenshots/forms.png" alt="FolioPDF Forms Mode" width="49%" />
+  <img src="assets/screenshots/forms.png" alt="FolioPDF Forms" width="49%" />
+  <img src="assets/screenshots/organize.png" alt="FolioPDF Organize Pages" width="49%" />
 </p>
+
+> *Note:* Windows WinUI 3 desktop screenshots and live Folio AI UI captures are omitted in this release because automated Version 2.0 release QA ran in headless environments. No mockups are substituted.
 
 ---
 
-## Installation
+## Installation Instructions
 
-1. Download **`FolioPDF-1.0.2.dmg`** from [Releases](https://github.com/riyad-tech/FolioPDF-Releases/releases/tag/v1.0.2) and verify its SHA-256 checksum.
-2. Open the DMG and drag **`FolioPDF.app`** into **`/Applications`**.
-3. On first launch (because the build is ad-hoc signed and not notarized):
-   - Right-click **`FolioPDF.app`** in `/Applications` → **Open**, then click **Open**; **or**
-   - Open **System Settings → Privacy & Security** → **Open Anyway**; **or**
-   - Run:
-     ```bash
-     xattr -dr com.apple.quarantine /Applications/FolioPDF.app
-     ```
-4. *(Optional)* Install external Homebrew tools for extra engines:
+### macOS (Apple Silicon ARM64)
+1. Download [`FolioPDF-v2.0.0-macos-arm64.tar.gz`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/FolioPDF-v2.0.0-macos-arm64.tar.gz) and [`SHA256SUMS.txt`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/SHA256SUMS.txt).
+2. Verify checksum and extract:
    ```bash
-   brew install qpdf                      # AES-256 R6 encryption, repair, attachments, OCG writes
-   brew install tesseract tesseract-lang  # Optional Bengali (ben) OCR
-   brew install --cask libreoffice        # Optional headless Office conversion
+   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+   tar -xzf FolioPDF-v2.0.0-macos-arm64.tar.gz
    ```
+3. All native shared libraries are bundled with `@loader_path` relative linkage — **no Homebrew installation is required**.
+4. **Unsigned / Ad-hoc Build Note:** On first launch, right-click → **Open** (or run `xattr -dr com.apple.quarantine` on the extracted folder).
 
-Full guide: [INSTALLATION.md](INSTALLATION.md)
+Full guide: [docs/installation/macos.md](docs/installation/macos.md)
+
+### Windows (x64)
+1. Install the [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and [Windows App SDK Runtime](https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads) if not already present.
+2. Download [`FolioPDF-v2.0.0-windows-x64.zip`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/FolioPDF-v2.0.0-windows-x64.zip) and [`SHA256SUMS.txt`](https://github.com/riyad-tech/FolioPDF-Releases/releases/download/v2.0.0/SHA256SUMS.txt).
+3. Verify checksum in PowerShell:
+   ```powershell
+   Get-FileHash .\FolioPDF-v2.0.0-windows-x64.zip -Algorithm SHA256
+   ```
+4. Extract to a local folder (e.g., `%LOCALAPPDATA%\FolioPDF\`) and run `FolioPDF.Windows.exe`. All required native DLLs and `tessdata` are bundled.
+5. **Unsigned Build Note:** If Windows Defender SmartScreen prompts, confirm the SHA-256 hash, then choose **More info** → **Run anyway**.
+
+Full guide: [docs/installation/windows.md](docs/installation/windows.md)
 
 ---
 
-## System Requirements
+## System Requirements & Supported Platforms
 
-| Requirement | Specification |
-|---|---|
-| Operating System | macOS 14.0 (Sonoma) or later |
-| Processor | Apple Silicon (`arm64` — M1, M2, M3, M4 or later) |
-| Disk Space | ~30 MB for `FolioPDF.app` (`7.8 MB` DMG download) |
-| Network | Not required (100% offline) |
+| Requirement | macOS | Windows |
+|---|---|---|
+| **Operating System** | macOS 14.0 (Sonoma) or later | Windows 10 (1809+) or Windows 11 |
+| **Architecture** | Apple Silicon (`arm64`) | 64-bit (`x64`) |
+| **RAM** | 8 GB minimum (16 GB+ for larger local AI models) | 8 GB minimum (16 GB+ for larger local AI models) |
+| **Optional Runtimes** | Ollama (Folio AI), LibreOffice (PPTX import) | `.NET 8` Desktop Runtime, Windows App SDK, Ollama (Folio AI), LibreOffice (PPTX import) |
 
 ---
 
-## Version History & Changelog
+## Folio AI — Local Privacy Overview
 
-See [CHANGELOG.md](CHANGELOG.md) for complete release notes and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) for honest scope disclosures.
+Folio AI is **100% optional** and **strictly local**:
+- **Zero Cloud APIs:** Your documents, prompts, and embeddings never leave your computer.
+- **Loopback-Only Enforcement:** Folio AI connects exclusively to local Ollama on `http://127.0.0.1:11434` (`localhost`); remote endpoints are blocked at parse time.
+- **No Forced Bloat:** Large AI models are not bundled in the installer; you install Ollama and pull models only if you choose to enable Folio AI.
 
-## FAQ
+---
 
-See [docs/FAQ.md](docs/FAQ.md) for common questions about Gatekeeper, privacy, optional tools, text editing, and default app setup.
+## Privacy, Security & Honest Disclosures
 
-## Support & Bug Reporting
+- **Permanent Redaction:** Object-level redaction permanently removes underlying text and bytes.
+- **No Untrusted PDF JavaScript Execution:** Embedded JavaScript is never executed and can be inspected and stripped.
+- **Cryptography:** AES-256 R6 encryption with granular permissions and PKCS#7/CMS `/ByteRange` digital signature verification.
+- **Current Version 2.0 Limitations (Honest Disclosure):**
+  - **Real Local Ollama Inference:** `NOT TESTED` in automated release QA (Ollama was not installed on the build host; loopback protocol & synthetic local server tests passed).
+  - **Interactive Desktop GUI Testing:** `NOT TESTED` in automated release QA (headless verification environments).
+  - **Optional LibreOffice PPTX Runtime:** `NOT TESTED` (LibreOffice was not installed on the build host).
+  - **Code Signing:** `v2.0.0` binaries are unsigned / ad-hoc signed pending Apple Developer ID notarization and Windows Authenticode signing.
 
-- **Bug reports & feature requests:** [Open an issue](https://github.com/riyad-tech/FolioPDF-Releases/issues) using the provided templates (do not attach personal or confidential PDFs).
-- **Support guide:** [SUPPORT.md](SUPPORT.md)
-- **Security disclosures:** [SECURITY.md](SECURITY.md)
+See [docs/privacy.md](docs/privacy.md), [SECURITY.md](SECURITY.md), and [docs/troubleshooting.md](docs/troubleshooting.md).
 
-## License & Third-Party Notices
+---
 
-- **FolioPDF (`v1.0.0`+):** Governed by the [FolioPDF Proprietary Software License](LICENSE) (`Copyright © 2026 Riyad Hasan. All rights reserved.`).
-- **Historical `v0.7.0`:** Originally published under the MIT License ([LICENSE-v0.7.0-MIT.txt](LICENSE-v0.7.0-MIT.txt)); those prior MIT permissions remain unchanged.
-- **Third-Party Components:** PDFium (BSD-3-Clause), Sparkle 2 (MIT), and optional external tools remain under their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+## Version History & Support
+
+- **Version History:** See [CHANGELOG.md](CHANGELOG.md).
+- **Troubleshooting:** See [docs/troubleshooting.md](docs/troubleshooting.md).
+- **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/riyad-tech/FolioPDF-Releases/issues).
+- **Support:** See [.github/SUPPORT.md](.github/SUPPORT.md).
+- **License & Third-Party Notices:** See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
